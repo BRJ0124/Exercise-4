@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jennie's Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="registerPage" class="auth-container">
+  <div class="auth-box">
+    <h2>Create Account</h2>
+    <input type="text" id="regName" placeholder="Full Name">
+    <input type="text" id="regUser" placeholder="Username">
+    <input type="password" id="regPass" placeholder="Password">
+    <button onclick="register()">Register</button>
+    <p>Already have an account? <span onclick="showLogin()">Login here</span></p>
+  </div>
+</div>
+
+<div id="loginPage" class="auth-container" style="display:none;">
+  <div class="auth-box">
+    <h2>Welcome Back</h2>
+    <input type="text" id="logUser" placeholder="Username">
+    <input type="password" id="logPass" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p>Don't have an account? <span onclick="showRegister()">Register</span></p>
+  </div>
+</div>
+
+<div id="dashboardPage" class="dashboard" style="display:none;">
+
+  <aside class="sidebar">
+    <h2 class="logo">Jennie's Hub</h2>
+    
+    <button class="side-btn" onclick="showSection('home')">🏠 Dashboard</button>
+    <button class="side-btn" onclick="showSection('hobbies')">🎨 My Hobbies</button>
+    <button class="side-btn" onclick="showSection('info')">📘 My Information</button>
+    <button class="logout-btn" onclick="logout()">🚪 Logout</button>
+  </aside>
+
+  <main class="main">
+
+    <section id="home" class="section">
+      <h2>Dashboard Overview</h2>
+      <p class="desc">
+        This dashboard contains menus and information about me.
+        Here, you'll get to know more about who I am 🌿✨
+      </p>
+
+      <div class="cards">
+        <div class="card pink">
+          <h3>✨ Name</h3>
+          <p id="dName"></p>
+        </div>
+
+        <div class="card purple">
+          <h3>🔐 Username</h3>
+          <p id="dUser"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies" class="section" style="display:none;">
+      <h2>My Hobbies 🌿</h2>
+      <ul class="list">
+        <li>🌸 Drawing/Sketching</li>
+        <li>🎧 Listening to worship music</li>
+        <li>🖥️ Learning web development</li>
+        <li>📚 Reading and reflecting</li>
+      </ul>
+    </section>
+
+    <section id="info" class="section" style="display:none;">
+      <h2>Personal Information 👤</h2>
+
+      <p><strong>Full Name:</strong> Jennie Rose G. Balbarino</p>
+      <p><strong>Personality:</strong> Introvert </p>
+      <p><strong>Calling:</strong> Grow spiritually & walk with God</p>
+      <p><strong>Goal:</strong> Improve coding skills + self-awareness</p>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
